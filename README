@@ -1,0 +1,7 @@
+Para rodar o código use:
+
+cat teste.j-- | runghc Main.hs
+
+Em caso de .txt use:
+
+cat teste.txt | runghc Main.hs

@@ -1,0 +1,41 @@
+double calcularDesconto(double valor, int pontos) {
+    int t;
+    double resultado;
+    
+    t = valor; 
+    resultado = valor * pontos; 
+    
+    return resultado;
+}
+
+int processarDados(int n) {
+    string texto;
+    texto = "Processando";
+    
+    n = n + texto; 
+    print(resultado); 
+    
+    return 1;
+}
+
+ {
+    int x;
+    double y;
+    string s1;
+    string s2;
+    
+    s1 = "UDESC";
+    s2 = "CCT";
+    
+    if (s1 == s2) {
+        print("Iguais");
+    }
+    
+    if (s1 == 10) {
+        print("Erro");
+    }
+    
+    y = calcularDesconto(100.0, 5.5); 
+    y = calcularDesconto(50.0);
+    x = funcaoInexistente(x);
+}

@@ -1,0 +1,10 @@
+=== 1. ANÁLISE LÉXICA ===
+[LBRACK,DECINT,ID "a",FIMLINHA,DECDOUBLE,ID "b",FIMLINHA,DECDOUBLE,ID "c",FIMLINHA,ID "a",ATRIB,NUMINT 5,FIMLINHA,ID "b",ATRIB,NUMDOUBLE 4.5,FIMLINHA,ID "c",ATRIB,ID "a",ADD,ID "b",FIMLINHA,RBRACK]
+
+=== 2. ANÁLISE SINTÁTICA (AST DECORADA) ===
+Prog [] [] ["a" :#: (TInt,0),"b" :#: (TDouble,0),"c" :#: (TDouble,0)] [Atrib "a" (Const (CInt 5)),Atrib "b" (Const (CDouble 4.5)),Atrib "c" (Add (IntDouble (IdVar "a")) (IdVar "b"))]
+
+=== 3. ANÁLISE SEMÂNTICA (LOGS) ===
+Nenhum erro ou aviso semântico foi detectado.
+-------------------------------------------------------------------------------
+=== PROCESSO CONCLUIDO: COMPILACAO BEM-SUCEDIDA (AVISOS ACEITOS) ===

@@ -1,0 +1,10 @@
+{
+  int a;
+  double b;
+  double c;
+
+  a = 5;
+  b = 4.5;
+
+  c = a + b;
+}
